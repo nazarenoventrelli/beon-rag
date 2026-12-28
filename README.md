@@ -1,4 +1,4 @@
-# rag-ollama-groq
+# beon-rag
 
 A small RAG service that answers questions about [dataset.md](dataset.md). See [specification.md](specification.md).
 
