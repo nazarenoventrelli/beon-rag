@@ -1,4 +1,4 @@
-# ai-live-coding-starter
+# rag-ollama-groq
 
 A small RAG service that answers questions about [dataset.md](dataset.md). See [specification.md](specification.md).
 
