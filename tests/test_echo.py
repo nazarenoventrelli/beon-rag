@@ -1,0 +1,19 @@
+from fastapi.testclient import TestClient
+
+from app.main import app
+
+client = TestClient(app)
+
+
+def test_health():
+    assert client.get("/health").json() == {"status": "ok"}
+
+
+def test_echo():
+    r = client.post("/echo", json={"message": "hola"})
+    assert r.status_code == 200
+    assert r.json() == {"message": "hola", "length": 4}
+
+
+def test_echo_validation():
+    assert client.post("/echo", json={}).status_code == 422
